@@ -1,0 +1,4 @@
+namespace yt_dlp_blood
+pub fn video_id(url: str) -> str { if url.contains("v=") { "found" } else { "none" } }
+pub fn main() needs { std.sys.Stdio, std.sys.Env } fails { std.sys.IoError } { let a = std.os.args(); let url = if a.len() > 0 { a[0] } else { "https://youtube.com/watch?v=abc" }; std.sys.Stdio.write_out("yt-dlp-blood: ${video_id(url)} ${url}\n")? }
+test "parse" { assert video_id("x?v=1") == "found" }

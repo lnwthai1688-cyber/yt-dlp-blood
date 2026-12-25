@@ -1,0 +1,5 @@
+Package {
+    name: "yt_dlp_blood"
+    version: "0.1.0"
+    entry: "yt_dlp_blood.main"
+}
